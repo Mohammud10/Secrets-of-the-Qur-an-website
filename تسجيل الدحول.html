@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            background-color: rgb(61, 54, 54);
+        }
+    .a{
+        margin: 60px;
+        width: 50%;
+        height: 350px;
+        background-color: rgb(110, 180, 180);
+        border-radius: 12px;
+    }
+    label{
+        margin: 12px;
+        font-size: 20px;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-weight: bold;
+       
+    }
+    input{
+        font-size: 25px;
+    }
+    #label9{
+       font-size: 30px;
+        background-color: aqua;
+    }
+    form{
+        background-color: aquamarine;
+        border-radius: 20px;
+        box-sizing: border-box;
+        border-color: blueviolet;
+    }
+    .LOGIN:hover{
+      font-size: 40px;font-weight: bold;
+      color: brown;background-color: burlywood;
+      cursor: pointer;
+      border-radius: 12px;box-sizing: border-box;
+    }
+    #email:valid{background-color: rgb(85, 243, 164);}
+    #email:invalid{background-color: rgb(172, 94, 94);}
+    #password:valid{background-color: rgb(85, 243, 164);}
+    #password:invalid{background-color: rgb(172, 94, 94);}
+    </style>
+    <link rel="icon" href="image/png-clipart-computer-icons-login-password-gesture-lock-screen-miscellaneous-silhouette.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول</title>
+</head>
+<body>
+    <center>
+    <fieldset class="a">
+       <legend><img src="image/png-clipart-computer-icons-login-person-user-avatar-log-smiley-desktop-wallpaper.png" alt="تسجيل الدخول" width="50" height="50"></legend>
+       <form action="">
+        <label id="label9" for="">أهلاً بك معنا فضلاً قم بتسجيل الدخول</label><br>
+        <label for="email">أسم المستخدم:</label><input type="email" id="email" placeholder="أدخل أسم المستخدم" required name="email" ><br><br>
+        <label for="password">كلمة المرور:</label><input type="password" id="password" placeholder="أدخل كلمة السر" required name="password" minlength="9" maxlength="12" ><br><br>
+        <input class="LOGIN" type="submit" value="LOGIN" name="LOGIN">
+       </form>
+    </fieldset></center>
+</body>
+</html>
